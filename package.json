@@ -1,0 +1,17 @@
+{
+  "name": "pocketfolders",
+  "version": "1.0.0",
+  "description": "Android-style application folders for GNOME Desktop.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node test/config-format.test.mjs",
+    "validate": "bash scripts/validate.sh",
+    "package": "bash scripts/package.sh"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.31.0",
+    "eslint": "^9.31.0"
+  }
+}

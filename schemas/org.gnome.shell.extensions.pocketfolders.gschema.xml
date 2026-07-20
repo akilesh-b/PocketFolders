@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.pocketfolders" path="/org/gnome/shell/extensions/pocketfolders/">
+    <key name="theme" type="s">
+      <default>'system'</default>
+      <summary>Theme</summary>
+      <description>Visual theme used for folders and popups.</description>
+    </key>
+    <key name="folder-size" type="i">
+      <default>82</default>
+      <range min="56" max="128"/>
+      <summary>Folder size</summary>
+      <description>Desktop folder actor size in pixels.</description>
+    </key>
+    <key name="icon-size" type="i">
+      <default>54</default>
+      <range min="32" max="96"/>
+      <summary>Icon size</summary>
+      <description>Application icon size inside folder popups.</description>
+    </key>
+    <key name="grid-columns" type="i">
+      <default>4</default>
+      <range min="3" max="6"/>
+      <summary>Grid columns</summary>
+      <description>Number of app columns shown in folder popups.</description>
+    </key>
+    <key name="popup-width" type="i">
+      <default>460</default>
+      <range min="280" max="920"/>
+      <summary>Popup width</summary>
+      <description>Folder popup width in pixels.</description>
+    </key>
+    <key name="popup-height" type="i">
+      <default>520</default>
+      <range min="260" max="820"/>
+      <summary>Popup height</summary>
+      <description>Folder popup height in pixels.</description>
+    </key>
+    <key name="corner-radius" type="i">
+      <default>28</default>
+      <range min="4" max="36"/>
+      <summary>Corner radius</summary>
+      <description>Surface corner radius in pixels.</description>
+    </key>
+    <key name="transparency" type="i">
+      <default>6</default>
+      <range min="0" max="60"/>
+      <summary>Transparency</summary>
+      <description>Popup transparency percentage.</description>
+    </key>
+    <key name="shadow-intensity" type="i">
+      <default>72</default>
+      <range min="0" max="100"/>
+      <summary>Shadow intensity</summary>
+      <description>Shadow strength percentage for visual elevation.</description>
+    </key>
+    <key name="animation-speed" type="i">
+      <default>100</default>
+      <range min="0" max="200"/>
+      <summary>Animation speed</summary>
+      <description>Animation speed percentage, where 100 is normal and 0 disables motion.</description>
+    </key>
+    <key name="snap-to-grid" type="b">
+      <default>true</default>
+      <summary>Snap to grid</summary>
+      <description>Whether moved desktop folders snap to the configured grid.</description>
+    </key>
+    <key name="grid-size" type="i">
+      <default>24</default>
+      <range min="8" max="96"/>
+      <summary>Grid size</summary>
+      <description>Desktop snap grid size in pixels.</description>
+    </key>
+  </schema>
+</schemalist>

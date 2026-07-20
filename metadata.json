@@ -1,0 +1,9 @@
+{
+  "uuid": "pocketfolders@akilesh.local",
+  "name": "PocketFolders",
+  "description": "Android-style application folders for GNOME Desktop.",
+  "shell-version": ["46", "47"],
+  "url": "https://github.com/akilesh/PocketFolders",
+  "settings-schema": "org.gnome.shell.extensions.pocketfolders",
+  "version": 1
+}
